@@ -1,90 +1,76 @@
 # 👋 Hi, I'm Ali Haider  
 
 **AI & Python Developer • Open-Source Contributor • ESoC 2025 Applicant (OpenML Track)**  
-Building practical AI systems across Agentic AI, LLMs, and Applied Machine Learning — with a strong focus on open, reproducible research.
+Focused on building practical, reliable, and open AI systems across Agentic AI, LLMs, and Applied Machine Learning.
 
 ---
 
 ## 🔍 About Me
 I work at the intersection of **AI engineering**, **ML systems**, and **open-source development**, with hands-on experience in:
 
-- **Agentic AI & LLM Systems** (chatbots, RAG, tool-using agents)  
-- **Applied Machine Learning** (datasets, modelling, evaluation, benchmarking)  
-- **AI Infrastructure & Reproducibility** (OpenML tools, dataset workflows, metadata pipelines)  
-- **Python Software Engineering** (clean, testable, modular codebases)
+- Agentic AI & LLM Systems (chatbots, RAG, tool-using agents)  
+- Applied Machine Learning (datasets, modelling, benchmarking)  
+- AI Infrastructure & Reproducibility (OpenML workflows, metadata pipelines)  
+- Python Software Engineering (clean, modular, testable code)
 
-I combine GenAI development with traditional ML techniques to build **scalable, reliable, end-to-end AI workflows**.
+I combine GenAI tools with classical ML to build **end-to-end, reproducible, and scalable AI workflows**.
 
 ---
 
-## 🎯 Current Goal — ESoC 2025 (AI-on-Demand × OpenML)
+## 🎯 Current Focus — ESoC 2025 (AI-on-Demand × OpenML)
 
-I have officially applied for the  
-**AI-on-Demand Platform × OpenML** project (GC.OS × European Summer of Code).
+I am applying for the **AI-on-Demand × OpenML** project at the  
+**European Summer of Code 2025 (GC.OS)**.
 
-My ongoing work includes:
+Recently, I completed:
 
-- 🔧 **Completed an official OpenML Python contribution**  
-  (fixing metadata editing in `edit_dataset()`, including tests)
-  
-- 🎓 **Created a complete demonstration notebook**  
-  showing the dataset metadata editing process before and after the fix
+### ⭐ Official OpenML Contribution  
+🔗 PR: https://github.com/openml/openml-python/pull/1488  
+Fixing metadata editing in `edit_dataset()` + added full test coverage.
 
-- 📦 **Maintaining a dedicated OpenML contributions portfolio**  
-  featuring my PR, notebook, documentation, and analysis
+### 📒 Demonstration Notebook  
+A complete before/after demonstration of the fixed behavior:  
+🔗 https://github.com/alihaider-aischolar/openml-contributions/tree/main/notebooks
 
-- 🔍 **Exploring integrations with scikit-learn, sktime, and OpenML APIs**
+### 📦 Contributions Portfolio  
+Contains my PR, notebook, screenshots, and documentation:  
+🔗 https://github.com/alihaider-aischolar/openml-contributions
 
-- 🧱 **Actively improving my open-source development workflows**  
-  (issues, PRs, testing, code reviews, documentation)
+### 🧱 Additional Work  
+- Study of OpenML integrations with scikit-learn and sktime  
+- Building reproducible ML workflows  
+- Strengthening open-source contribution workflow (issues, PRs, tests)
 
-My goal is to contribute meaningfully to the OpenML ecosystem and help build **transparent, open, high-quality ML infrastructure**.
+My goal is to contribute meaningfully to the OpenML ecosystem and support  
+**open, trustworthy, and high-quality ML infrastructure**.
 
 ---
 
 ## 🧠 Tech Stack
 
-**Languages:**  
-Python, JavaScript  
-
-**AI / ML Ecosystem:**  
-OpenML, scikit-learn, HuggingFace, sktime, LangChain, RAG  
-
-**Systems & Tools:**  
-LLMs, embeddings, vector search, agent tools  
-
-**Dev Tools:**  
-Git, GitHub, Jupyter, Docker, VSCode, Pytest  
-
-**Expertise Areas:**  
-ML pipelines • Benchmarking • Data processing • Python engineering • Open-source software
+**Languages:** Python, JavaScript  
+**AI / ML:** OpenML, scikit-learn, HuggingFace, sktime, LangChain  
+**AI Systems:** LLMs, embeddings, retrieval, agent tools  
+**Tools:** Git, GitHub, Jupyter, Docker, Pytest, VSCode  
+**Expertise:** ML pipelines • Benchmarking • Data engineering • OSS development
 
 ---
 
-## 📘 Featured Repositories
+## 📘 Featured Work
 
-### ⭐ **OpenML Contributions Portfolio**
-📎 https://github.com/alihaider-aischolar/openml-contributions  
-Contains my ESoC entrance-task PR, notebook demo, documentation, and analysis.
+### 🔧 OpenML Python Fork (with my PR Branch)
+https://github.com/alihaider-aischolar/openml-python
 
-### 🔧 **openml-python Fork (with my PR Branch)**
-📎 https://github.com/alihaider-aischolar/openml-python  
-Includes the bug fix + tests for `edit_dataset()`.
+### 📁 OpenML Contributions Portfolio  
+https://github.com/alihaider-aischolar/openml-contributions
 
-### 📒 **Notebook Demo — Fixing Metadata Editing**
-📎 In the contributions repo → `notebooks/`
-
-### 🧪 **ML Experiments & Benchmarks (OpenML)**
-*(more notebooks being added daily)*  
-Focus on reproducibility, dataset exploration, and classical ML workflows.
-
-### 🤖 **Agentic AI Utilities**
-Small experimental utilities for building agents, workflows, and automations.
+### 🤖 Agentic AI Utilities  
+Small utilities and experiments for agents, workflows, and automation.
 
 ---
 
 ## 📫 Contact  
-📧 **Email:** alihaider.aischolar@gmail.com  
-🔗 **GitHub:** github.com/alihaider-aischolar  
+📧 Email: **alihaider.aischolar@gmail.com**  
+🔗 GitHub: **github.com/alihaider-aischolar**
 
 Let’s build open, reliable, and impactful AI systems together.
