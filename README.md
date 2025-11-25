@@ -1,35 +1,44 @@
 # 👋 Hi, I'm Ali Haider  
 
 **AI & Python Developer • Open-Source Contributor • ESoC 2025 Applicant (OpenML Track)**  
-Focused on building practical and reliable AI systems across Agentic AI, LLMs, and Applied Machine Learning.
+Building practical AI systems across Agentic AI, LLMs, and Applied Machine Learning — with a strong focus on open, reproducible research.
 
 ---
 
 ## 🔍 About Me
 I work at the intersection of **AI engineering**, **ML systems**, and **open-source development**, with hands-on experience in:
 
-- **Agentic AI & LLM Systems** — chatbots, tool-using agents, RAG pipelines, task automation  
-- **Applied Machine Learning** — dataset handling, modelling, evaluation, benchmarking  
-- **AI Infrastructure** — model sharing, reproducibility, OpenML ecosystem tools  
-- **Python Software Engineering** — clean, modular, testable codebases for real-world use  
+- **Agentic AI & LLM Systems** (chatbots, RAG, tool-using agents)  
+- **Applied Machine Learning** (datasets, modelling, evaluation, benchmarking)  
+- **AI Infrastructure & Reproducibility** (OpenML tools, dataset workflows, metadata pipelines)  
+- **Python Software Engineering** (clean, testable, modular codebases)
 
-My background spans both **GenAI applications** and **traditional ML**, enabling me to build end-to-end AI workflows that are scalable, reproducible, and reliable.
+I combine GenAI development with traditional ML techniques to build **scalable, reliable, end-to-end AI workflows**.
 
 ---
 
 ## 🎯 Current Goal — ESoC 2025 (AI-on-Demand × OpenML)
-I am preparing for the **European Summer of Code 2025**, specifically applying for the  
-**AI-on-Demand Platform × OpenML** project in collaboration with the **German Center for Open Source AI (GC.OS)**.
 
-I am currently working on:
+I have officially applied for the  
+**AI-on-Demand Platform × OpenML** project (GC.OS × European Summer of Code).
 
-- Contributing to **openml-python** (entrance task PR in progress)  
-- Building reproducible ML benchmarking notebooks using OpenML datasets  
-- Studying integrations with scikit-learn, sktime, and other OSS ML tools  
-- Strengthening open-source workflows (issues, PRs, testing, documentation)  
-- Developing small experimental LLM agents & utilities for practical AI tasks  
+My ongoing work includes:
 
-My aim is to contribute meaningfully to the OpenML ecosystem and help build open, trustworthy AI infrastructure.
+- 🔧 **Completed an official OpenML Python contribution**  
+  (fixing metadata editing in `edit_dataset()`, including tests)
+  
+- 🎓 **Created a complete demonstration notebook**  
+  showing the dataset metadata editing process before and after the fix
+
+- 📦 **Maintaining a dedicated OpenML contributions portfolio**  
+  featuring my PR, notebook, documentation, and analysis
+
+- 🔍 **Exploring integrations with scikit-learn, sktime, and OpenML APIs**
+
+- 🧱 **Actively improving my open-source development workflows**  
+  (issues, PRs, testing, code reviews, documentation)
+
+My goal is to contribute meaningfully to the OpenML ecosystem and help build **transparent, open, high-quality ML infrastructure**.
 
 ---
 
@@ -38,33 +47,39 @@ My aim is to contribute meaningfully to the OpenML ecosystem and help build open
 **Languages:**  
 Python, JavaScript  
 
-**AI / ML:**  
-OpenML, scikit-learn, HuggingFace, sktime, LangChain, RAG systems  
+**AI / ML Ecosystem:**  
+OpenML, scikit-learn, HuggingFace, sktime, LangChain, RAG  
 
-**AI Systems:**  
-LLMs, chatbots, agent-based systems, embeddings, vector search  
+**Systems & Tools:**  
+LLMs, embeddings, vector search, agent tools  
 
-**Tools & Dev:**  
-Git, GitHub, Jupyter, Docker, FastAPI, VSCode, Pytest  
+**Dev Tools:**  
+Git, GitHub, Jupyter, Docker, VSCode, Pytest  
 
 **Expertise Areas:**  
-Data processing • Machine learning workflows • Open-source development • Model evaluation • Python engineering  
+ML pipelines • Benchmarking • Data processing • Python engineering • Open-source software
 
 ---
 
 ## 📘 Featured Repositories
 
-### 🔧 `openml-prep` *(coming soon)*  
-Notebook experiments with OpenML datasets, benchmarking, and reproducible ML workflows.
+### ⭐ **OpenML Contributions Portfolio**
+📎 https://github.com/alihaider-aischolar/openml-contributions  
+Contains my ESoC entrance-task PR, notebook demo, documentation, and analysis.
 
-### 🧪 `agentic-ai-lab` *(coming soon)*  
-Experimental LLM agents, chatbot tools, and GenAI utilities.
+### 🔧 **openml-python Fork (with my PR Branch)**
+📎 https://github.com/alihaider-aischolar/openml-python  
+Includes the bug fix + tests for `edit_dataset()`.
 
-### 📚 `ml-basics` *(coming soon)*  
-Clean, well-structured ML scripts demonstrating Python, data science, and evaluation fundamentals.
+### 📒 **Notebook Demo — Fixing Metadata Editing**
+📎 In the contributions repo → `notebooks/`
 
-### ⭐ ESoC Entrance Task  
-My PR contribution to **openml-python** (link will be added once submitted).
+### 🧪 **ML Experiments & Benchmarks (OpenML)**
+*(more notebooks being added daily)*  
+Focus on reproducibility, dataset exploration, and classical ML workflows.
+
+### 🤖 **Agentic AI Utilities**
+Small experimental utilities for building agents, workflows, and automations.
 
 ---
 
@@ -72,5 +87,4 @@ My PR contribution to **openml-python** (link will be added once submitted).
 📧 **Email:** alihaider.aischolar@gmail.com  
 🔗 **GitHub:** github.com/alihaider-aischolar  
 
-Let’s build reliable, open, and practical AI systems.
-
+Let’s build open, reliable, and impactful AI systems together.
